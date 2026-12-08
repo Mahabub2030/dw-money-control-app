@@ -269,7 +269,7 @@ export function LoginForm({
   });
 
   const demoUsers = [
-    { label: "Admin", email: "admin@gmail.com", password: "Amdin@2030" },
+    { label: "Admin", email: "superadmin@gmail.com", password: "12345678" },
     { label: "User", email: "user@gmail.com", password: "1234579Ww@" },
     { label: "Agent", email: "useragent@gmail.com", password: "12345678" },
   ];
