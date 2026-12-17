@@ -156,3 +156,4 @@ digital-wallet-frontend/
 - "typescript": "^5.5.3",
 - "typescript-eslint": "^8.7.0",
 - "vite": "^5.4.8"
+# dw-money-control-app
