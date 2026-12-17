@@ -102,7 +102,7 @@ export default function TransactionsPage() {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8 animate-in fade-in duration-500">
       <Helmet>
-        <title>Statement | NEOPAY Transaction History</title>
+        <title>Statement | DW Transaction History</title>
         <meta name="description" content="View all wallet transactions" />
       </Helmet>
 
@@ -245,7 +245,7 @@ export default function TransactionsPage() {
                                 day: "2-digit",
                                 month: "short",
                                 year: "numeric",
-                              }
+                              },
                             )}
                           </span>
                           <span className="text-[10px] font-black text-muted-foreground uppercase opacity-70">

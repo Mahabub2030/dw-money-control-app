@@ -20,7 +20,7 @@ const FEATURES = [
     id: "instant-transfer",
     title: "Instant Transfer",
     short: "Send & receive money instantly.",
-    long: "Real-time transfers between NeoPay users and external accounts (agents/banks). Optimized routing ensures near-zero delay and instant confirmation.",
+    long: "Real-time transfers between DW users and external accounts (agents/banks). Optimized routing ensures near-zero delay and instant confirmation.",
     icon: Zap,
     badge: "Core",
     color: "text-amber-500",
@@ -86,7 +86,7 @@ const FEATURES = [
     id: "uptime",
     title: "High Availability",
     short: "Always-on wallet access.",
-    long: "NeoPay ensures 24/7 uptime for all wallet services, allowing users and agents to manage money anytime without interruptions.",
+    long: "DW ensures 24/7 uptime for all wallet services, allowing users and agents to manage money anytime without interruptions.",
     icon: Clock,
     color: "text-cyan-500",
     bgColor: "bg-cyan-500/10",
@@ -128,7 +128,7 @@ const FeaturesPanel = () => {
                 <div
                   className={cn(
                     "w-12 h-12 rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-110",
-                    f.bgColor
+                    f.bgColor,
                   )}
                 >
                   <f.icon className={cn("w-6 h-6", f.color)} />

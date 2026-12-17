@@ -5,7 +5,7 @@
 //   return (
 //     <div className="bg-muted flex min-h-svh flex-col items-center justify-center p-6 md:p-10">
 //       <Helmet>
-//         <title>Register - NEOPAY </title>
+//         <title>Register - DW </title>
 //         <meta name="description" content="This is Register Page" />
 //       </Helmet>
 //       <div className="w-full max-w-sm md:max-w-4xl">
@@ -25,10 +25,10 @@ const Register = () => {
   return (
     <div className="relative min-h-svh flex items-center justify-center p-4 md:p-10 bg-background overflow-hidden">
       <Helmet>
-        <title>Register - NEOPAY</title>
+        <title>Register - DW</title>
         <meta
           name="description"
-          content="Create your secure NeoPay wallet account"
+          content="Create your secure DW wallet account"
         />
       </Helmet>
 

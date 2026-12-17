@@ -57,8 +57,8 @@ const WorksSection = () => {
             transition={{ delay: 0.1 }}
             className="text-muted-foreground text-lg leading-relaxed"
           >
-            NeoPay makes managing your money simple and secure. Follow these
-            easy steps to take full control of your digital finances.
+            DW makes managing your money simple and secure. Follow these easy
+            steps to take full control of your digital finances.
           </motion.p>
         </div>
 

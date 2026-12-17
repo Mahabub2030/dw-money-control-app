@@ -6,7 +6,7 @@ const Contact = () => {
   return (
     <div className="">
       <Helmet>
-        <title>Contact - NEOPAY</title>
+        <title>Contact - DW</title>
         <meta name="description" content="This is Contact Page" />
       </Helmet>
       <ContactHero />

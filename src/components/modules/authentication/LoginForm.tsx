@@ -270,8 +270,8 @@ export function LoginForm({
 
   const demoUsers = [
     { label: "Admin", email: "admin@gmail.com", password: "12345678" },
-    { label: "User", email: "user@gmail.com", password: "1234579Ww@" },
-    { label: "Agent", email: "agent@gmail.com", password: "12345678" },
+    { label: "User", email: "User@gmail.com", password: "1234579Ww@" },
+    { label: "Agent", email: "agent@gmail.com", password: "1234579Ww@" },
   ];
 
   const handleSubmit = async (data: z.infer<typeof loginSchema>) => {

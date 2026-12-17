@@ -120,7 +120,7 @@
 //   return (
 //     <div className="max-w-6xl container mx-auto px-3 sm:px-4 md:px-6 py-6 md:py-8 space-y-6">
 //       <Helmet>
-//         <title>NEOPAY - Digital Wallet for NEOPAY</title>
+//         <title>DW - Digital Wallet for DW</title>
 //         <meta name="description" content="This is Transactions Page" />
 //       </Helmet>
 //       {/* Header */}
@@ -458,11 +458,8 @@ export default function TransactionHistory() {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8  animate-in fade-in duration-700">
       <Helmet>
-        <title>Transaction History | NEOPAY</title>
-        <meta
-          name="description"
-          content="Manage your NeoPay transaction history"
-        />
+        <title>Transaction History | DW</title>
+        <meta name="description" content="Manage your DW transaction history" />
       </Helmet>
 
       {/* Header Section */}

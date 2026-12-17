@@ -7,7 +7,7 @@ const Pricing = () => {
   return (
     <div>
       <Helmet>
-        <title>Pricing - NEOPAY</title>
+        <title>Pricing - DW</title>
         <meta name="description" content="This is About Page" />
       </Helmet>
       <PricingSection />

@@ -101,7 +101,7 @@ export default function ManageUser() {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
       <Helmet>
-        <title>User Management | NEOPAY Admin</title>
+        <title>User Management | DW Admin</title>
       </Helmet>
 
       {/* Modern Header Section */}

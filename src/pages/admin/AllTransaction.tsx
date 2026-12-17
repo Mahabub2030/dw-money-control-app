@@ -106,7 +106,7 @@ const AllTransaction = () => {
 
   const transactions = useMemo(
     () => transactionData?.data ?? [],
-    [transactionData]
+    [transactionData],
   );
   const total = transactionData?.meta?.total ?? 0;
   const totalPages = transactionData?.meta?.totalPage ?? 1;
@@ -116,7 +116,7 @@ const AllTransaction = () => {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8">
       <Helmet>
-        <title>All Transactions | NEOPAY Admin</title>
+        <title>All Transactions | DW Admin</title>
       </Helmet>
 
       {/* Header */}
@@ -204,7 +204,7 @@ const AllTransaction = () => {
                     <div
                       className={`absolute left-0 top-0 w-1.5 h-full ${meta.color.replace(
                         "text",
-                        "bg"
+                        "bg",
                       )}`}
                     />
                     <CardHeader className="flex flex-row items-center justify-between pb-4">
@@ -383,7 +383,7 @@ const AllTransaction = () => {
       {/* Footer */}
       <div className="text-center pt-5 border-t border-border/50">
         <p className="text-[10px] font-black text-muted-foreground uppercase tracking-[0.4em]">
-          Neopay Ecosystem Ledger
+          DW Ecosystem Ledger
         </p>
       </div>
     </div>

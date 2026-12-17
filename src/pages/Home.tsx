@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <div>
       <Helmet>
-        <title>Home - NEOPAY</title>
+        <title>Home - DW</title>
         <meta name="description" content="This is Home Page" />
       </Helmet>
       <HeroSection></HeroSection>

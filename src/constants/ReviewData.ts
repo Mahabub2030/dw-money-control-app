@@ -3,7 +3,7 @@ export const reviewData = [
     id: 1,
     name: "Rahim",
     feedback:
-      "NeoPay makes money transfer super easy and secure! I can send money to my family within seconds without any hassle. The interface is simple, and I always feel confident knowing my transactions are safe.",
+      "DW makes money transfer super easy and secure! I can send money to my family within seconds without any hassle. The interface is simple, and I always feel confident knowing my transactions are safe.",
     image: "https://randomuser.me/api/portraits/men/32.jpg",
     role: "Software Engineer",
   },
@@ -11,7 +11,7 @@ export const reviewData = [
     id: 2,
     name: "Karim",
     feedback:
-      "I love the agent system. It makes deposit and withdrawal extremely convenient. I can rely on NeoPay agents even late at night, which is very helpful for my business.",
+      "I love the agent system. It makes deposit and withdrawal extremely convenient. I can rely on DW agents even late at night, which is very helpful for my business.",
     image: "https://randomuser.me/api/portraits/men/45.jpg",
     role: "Business Owner",
   },
@@ -27,7 +27,7 @@ export const reviewData = [
     id: 4,
     name: "Sami",
     feedback:
-      "The customer support is extremely helpful and fast! Whenever I faced any issues, the support team solved them within minutes, which gave me great confidence in NeoPay.",
+      "The customer support is extremely helpful and fast! Whenever I faced any issues, the support team solved them within minutes, which gave me great confidence in DW.",
     image: "https://randomuser.me/api/portraits/men/12.jpg",
     role: "Designer",
   },
@@ -35,7 +35,7 @@ export const reviewData = [
     id: 5,
     name: "Nabila",
     feedback:
-      "I recommend NeoPay to all my friends and family. It has become part of my daily life for paying bills, shopping, and transferring money safely.",
+      "I recommend DW to all my friends and family. It has become part of my daily life for paying bills, shopping, and transferring money safely.",
     image: "https://randomuser.me/api/portraits/women/22.jpg",
     role: "Entrepreneur",
   },
@@ -59,7 +59,7 @@ export const reviewData = [
     id: 8,
     name: "Hasan",
     feedback:
-      "NeoPay helped me send money to my family instantly while I was abroad. The instant transfer option is truly a lifesaver for me and my loved ones.",
+      "DW helped me send money to my family instantly while I was abroad. The instant transfer option is truly a lifesaver for me and my loved ones.",
     image: "https://randomuser.me/api/portraits/men/19.jpg",
     role: "Bank Officer",
   },
@@ -75,7 +75,7 @@ export const reviewData = [
     id: 10,
     name: "Jamal",
     feedback:
-      "NeoPay’s cashback offers are really rewarding! Every time I shop through NeoPay, I get points or cashback which makes it even more enjoyable to use.",
+      "DW’s cashback offers are really rewarding! Every time I shop through DW, I get points or cashback which makes it even more enjoyable to use.",
     image: "https://randomuser.me/api/portraits/men/50.jpg",
     role: "Student",
   },
@@ -91,7 +91,7 @@ export const reviewData = [
     id: 12,
     name: "Omar",
     feedback:
-      "I’ve been using NeoPay for months and never faced any issue. The app updates regularly and always brings new features, which keeps the experience fresh.",
+      "I’ve been using DW for months and never faced any issue. The app updates regularly and always brings new features, which keeps the experience fresh.",
     image: "https://randomuser.me/api/portraits/men/70.jpg",
     role: "IT Specialist",
   },
@@ -99,7 +99,7 @@ export const reviewData = [
     id: 13,
     name: "Riya",
     feedback:
-      "I feel safe keeping my money in NeoPay. The security measures like OTP and biometric login make me trust this app more than other wallets.",
+      "I feel safe keeping my money in DW. The security measures like OTP and biometric login make me trust this app more than other wallets.",
     image: "https://randomuser.me/api/portraits/women/42.jpg",
     role: "Doctor",
   },
@@ -115,7 +115,7 @@ export const reviewData = [
     id: 15,
     name: "Nusrat",
     feedback:
-      "NeoPay is now my go-to digital wallet. I love how easy it is to recharge mobile phones, pay bills, and even shop online. It saves both my time and energy.",
+      "DW is now my go-to digital wallet. I love how easy it is to recharge mobile phones, pay bills, and even shop online. It saves both my time and energy.",
     image: "https://randomuser.me/api/portraits/women/18.jpg",
     role: "HR Manager",
   },

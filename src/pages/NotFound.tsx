@@ -7,7 +7,7 @@ const NotFoundPage = () => {
   return (
     <div className="flex items-center justify-center min-h-screen px-6">
       <Helmet>
-        <title>NotFound - NEOPAY</title>
+        <title>NotFound - DW</title>
         <meta name="description" content="This is NotFound Page" />
       </Helmet>
       <Card className="max-w-lg w-full text-center shadow-none">

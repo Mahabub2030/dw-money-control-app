@@ -9,7 +9,7 @@ const About = () => {
   return (
     <div>
       <Helmet>
-        <title>About - NEOPAY</title>
+        <title>About - DW</title>
         <meta name="description" content="This is About Page" />
       </Helmet>
       <AboutHero></AboutHero>

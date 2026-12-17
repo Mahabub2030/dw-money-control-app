@@ -1,7 +1,26 @@
-import { motion } from "framer-motion";
+import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { Mail, MessageSquare, PhoneCall } from "lucide-react";
 
+const HEADING = ["Let's", "build", "the", "future", "of"];
+
+const container: Variants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.09 } },
+};
+
+const rise: Variants = {
+  hidden: { opacity: 0, y: 30, filter: "blur(8px)" },
+  show: {
+    opacity: 1,
+    y: 0,
+    filter: "blur(0px)",
+    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+  },
+};
+
 const ContactHero = () => {
+  const reduce = useReducedMotion();
+
   return (
     <section className="relative py-20 overflow-hidden bg-background">
       {/* Background Decorative Elements */}
@@ -16,24 +35,27 @@ const ContactHero = () => {
 
         {/* Floating Blobs */}
         <motion.div
-          animate={{ x: [0, 50, 0], y: [0, 30, 0] }}
+          animate={reduce ? undefined : { x: [0, 50, 0], y: [0, 30, 0] }}
           transition={{ duration: 10, repeat: Infinity, ease: "linear" }}
           className="absolute -top-24 -left-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl"
         />
         <motion.div
-          animate={{ x: [0, -40, 0], y: [0, 50, 0] }}
+          animate={reduce ? undefined : { x: [0, -40, 0], y: [0, 50, 0] }}
           transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
           className="absolute -bottom-24 -right-24 w-80 h-80 bg-chart-2/10 rounded-full blur-3xl"
         />
       </div>
 
       <div className="relative z-10 w-11/12 md:w-11/12 lg:w-11/12 xl:container mx-auto">
-        <div className="text-center">
+        <motion.div
+          variants={container}
+          initial="hidden"
+          animate="show"
+          className="text-center"
+        >
           {/* Top Badge */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
+            variants={rise}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary text-secondary-foreground border border-primary/20 mb-6"
           >
             <span className="relative flex h-2 w-2">
@@ -46,40 +68,80 @@ const ContactHero = () => {
           </motion.div>
 
           {/* Main Heading */}
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight text-foreground mb-6"
-          >
-            Let&apos;s build the future of <br />
-            <span className="text-primary inline-block">Digital Finance</span>
-          </motion.h1>
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight text-foreground mb-8">
+            {HEADING.map((word) => (
+              <motion.span
+                key={word}
+                variants={rise}
+                className="inline-block mr-[0.25em]"
+              >
+                {word}
+              </motion.span>
+            ))}
+            <br />
+            <motion.span
+              variants={rise}
+              className="relative inline-block text-primary"
+            >
+              Digital Finance
+              {/* Underline draws itself, then a light runs along it */}
+              <svg
+                aria-hidden
+                viewBox="0 0 300 16"
+                preserveAspectRatio="none"
+                className="absolute -bottom-3 left-0 h-4 w-full overflow-visible"
+              >
+                <motion.path
+                  d="M3 12 Q 150 0 297 9"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="4"
+                  strokeLinecap="round"
+                  initial={{ pathLength: 0, opacity: 0 }}
+                  animate={{ pathLength: 1, opacity: 1 }}
+                  transition={{ duration: 1.2, delay: 0.9, ease: "easeInOut" }}
+                />
+                {!reduce && (
+                  <motion.path
+                    d="M3 12 Q 150 0 297 9"
+                    fill="none"
+                    stroke="white"
+                    strokeWidth="3"
+                    strokeLinecap="round"
+                    initial={{ pathLength: 0.15, pathOffset: 0, opacity: 0 }}
+                    animate={{ pathOffset: [0, 0.85], opacity: [0, 0.8, 0] }}
+                    transition={{
+                      duration: 1.4,
+                      delay: 2.2,
+                      repeat: Infinity,
+                      repeatDelay: 1.5,
+                    }}
+                  />
+                )}
+              </svg>
+            </motion.span>
+          </h1>
 
           {/* Subtext */}
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            variants={rise}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-12"
           >
             Have questions, need support, or want to explore business
-            opportunities? Our NeoPay expert team is here to help you scale your
+            opportunities? Our DW expert team is here to help you scale your
             wallet experience.
           </motion.p>
 
           {/* Quick Contact Cards */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, delay: 0.3 }}
+            variants={container}
             className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto"
           >
             {[
               {
                 icon: <Mail />,
                 label: "Email Us",
-                value: "support@neopay.com",
+                value: "support@DW.com",
               },
               {
                 icon: <MessageSquare />,
@@ -92,9 +154,11 @@ const ContactHero = () => {
                 value: "+880 123 456 789",
               },
             ].map((item, index) => (
-              <div
+              <motion.div
                 key={index}
-                className="flex items-center gap-4 p-4 rounded-2xl bg-card border border-border hover:border-primary/50 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300 group"
+                variants={rise}
+                whileHover={{ y: -8, scale: 1.03 }}
+                className="flex items-center gap-4 p-4 rounded-2xl bg-card border border-border hover:border-primary/50 hover:shadow-lg hover:shadow-primary/5 transition-[border-color,box-shadow] duration-300 group"
               >
                 <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors duration-300">
                   {item.icon}
@@ -107,10 +171,10 @@ const ContactHero = () => {
                     {item.value}
                   </p>
                 </div>
-              </div>
+              </motion.div>
             ))}
           </motion.div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

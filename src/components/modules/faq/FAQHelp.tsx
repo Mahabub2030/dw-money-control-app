@@ -26,7 +26,7 @@ const FAQHelp = () => {
                 onClick={() =>
                   window.open(
                     "https://meet.google.com/med-fpru-gyg?fbclid=IwY2xjawKhDWVleHRuA2FlbQIxMABicmlkETFSSWNtWlVxOTRERkJkMXpoAR6eeZ3Go3JzqYPJO3HGR7pyhmQ87ZYlAc3kBj9fQdYtOygAKdcqxaOJaS054w_aem_VPFs57xgzt-UD3Ib8jKg5w",
-                    "_blank"
+                    "_blank",
                   )
                 }
                 className="w-full bg-white text-primary hover:bg-gray-100 font-bold h-12 rounded-lg"
@@ -71,7 +71,7 @@ const FAQHelp = () => {
                     Email
                   </p>
                   <p className="text-sm font-bold text-foreground">
-                    support@neopay.com
+                    support@DW.com
                   </p>
                 </div>
               </div>

@@ -50,7 +50,7 @@ const ReviewSection = () => {
             className="text-muted-foreground text-lg"
           >
             Join thousands of satisfied users who have transformed their digital
-            banking experience with NeoPay.
+            banking experience with DW.
           </motion.p>
         </div>
 
@@ -154,7 +154,7 @@ const ReviewSection = () => {
               size="lg"
               className="h-12 lg:h-14 px-10 rounded-lg font-bold text-md shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-all active:scale-95"
             >
-              Start Your Journey with NeoPay
+              Start Your Journey with DW
             </Button>
           </motion.div>
         )}

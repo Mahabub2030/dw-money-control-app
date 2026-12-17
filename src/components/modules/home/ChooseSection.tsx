@@ -51,7 +51,7 @@ const ChooseSection = () => {
               className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider"
             >
               <CheckCircle2 className="w-4 h-4" />
-              <span>NeoPay Advantage</span>
+              <span>DW Advantage</span>
             </motion.div>
 
             <motion.h2
@@ -62,7 +62,7 @@ const ChooseSection = () => {
               className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight"
             >
               Why thousands of users <br />
-              <span className="text-primary">choose NeoPay</span> every day.
+              <span className="text-primary">choose DW</span> every day.
             </motion.h2>
 
             <motion.p
@@ -73,8 +73,8 @@ const ChooseSection = () => {
               className="text-muted-foreground text-lg leading-relaxed max-w-lg"
             >
               We provide a secure, scalable and user-friendly platform. Whether
-              you are an individual or an agent, NeoPay makes your financial
-              journey easier.
+              you are an individual or an agent, DW makes your financial journey
+              easier.
             </motion.p>
 
             <motion.div

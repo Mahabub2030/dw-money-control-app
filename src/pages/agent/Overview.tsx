@@ -109,7 +109,7 @@ export default function AgentOverview() {
       className="max-w-7xl container mx-auto py-6 space-y-8"
     >
       <Helmet>
-        <title>Agent Overview | NEOPAY</title>
+        <title>Agent Overview | DW</title>
       </Helmet>
 
       {/* Header Section */}

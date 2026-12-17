@@ -119,7 +119,7 @@ const Verify = () => {
   return (
     <div className="flex items-center justify-center min-h-screen bg-gray-100 dark:bg-black">
       <Helmet>
-        <title>Verify - NEOPAY</title>
+        <title>Verify - DW</title>
         <meta name="description" content="This is Verify Page" />
       </Helmet>
       {confirm ? (
@@ -183,7 +183,7 @@ const Verify = () => {
                 <span className="ml-1 font-semibold">
                   {`${Math.floor(timer / 60)}:${String(timer % 60).padStart(
                     2,
-                    "0"
+                    "0",
                   )}`}
                 </span>
                 <Button className="w-full mt-4" type="submit">

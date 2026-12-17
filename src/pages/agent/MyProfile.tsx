@@ -104,7 +104,7 @@ export default function AgentProfile() {
       className="max-w-7xl container mx-auto py-6 space-y-8"
     >
       <Helmet>
-        <title>Agent Profile | NEOPAY</title>
+        <title>Agent Profile | DW</title>
       </Helmet>
 
       {/* Modern Header */}
@@ -214,7 +214,7 @@ export default function AgentProfile() {
                 {userData?.data?.createdAt
                   ? new Date(userData.data.createdAt).toLocaleDateString(
                       "en-US",
-                      { year: "numeric", month: "long", day: "numeric" }
+                      { year: "numeric", month: "long", day: "numeric" },
                     )
                   : "N/A"}
               </p>

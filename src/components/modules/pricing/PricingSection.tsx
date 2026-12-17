@@ -1,5 +1,10 @@
 import React, { useState } from "react";
-import { motion } from "framer-motion";
+import {
+  AnimatePresence,
+  motion,
+  useReducedMotion,
+  type Variants,
+} from "framer-motion";
 import { Check, Zap, Shield, Crown } from "lucide-react";
 
 type Tier = {
@@ -57,7 +62,32 @@ const tiers: Tier[] = [
   },
 ];
 
+const cardVariants: Variants = {
+  hidden: { opacity: 0, y: 60, filter: "blur(8px)" },
+  show: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    filter: "blur(0px)",
+    transition: { duration: 0.7, delay: i * 0.15, ease: [0.22, 1, 0.36, 1] },
+  }),
+  hover: {
+    y: -12,
+    transition: { type: "spring", stiffness: 250, damping: 18 },
+  },
+};
+
+const listVariants: Variants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.08, delayChildren: 0.3 } },
+};
+
+const featureVariants: Variants = {
+  hidden: { opacity: 0, x: -16 },
+  show: { opacity: 1, x: 0 },
+};
+
 const PricingSection = () => {
+  const reduce = useReducedMotion();
   const [isYearly, setIsYearly] = useState(false);
 
   return (
@@ -66,7 +96,11 @@ const PricingSection = () => {
         {/* Header */}
         <section className="relative pb-10 overflow-hidden">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10 pointer-events-none">
-            <div className="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-primary/10 rounded-[100%] blur-[120px]" />
+            <motion.div
+              animate={reduce ? undefined : { scale: [1, 1.3, 1] }}
+              transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+              className="absolute top-[-10%] inset-x-0 mx-auto w-[600px] h-[300px] bg-primary/10 rounded-[100%] blur-[120px]"
+            />
           </div>
 
           <div className="container mx-auto">
@@ -93,7 +127,33 @@ const PricingSection = () => {
                 className="text-4xl md:text-5xl lg:text-7xl font-black tracking-tight text-foreground leading-[1.1]"
               >
                 Ready to scale your <br />
-                <span className="text-primary italic">NeoPay</span> wallet?
+                <span className="relative inline-block px-2 text-primary italic">
+                  DW
+                  {/* Underline draws itself */}
+                  <svg
+                    aria-hidden
+                    viewBox="0 0 100 12"
+                    preserveAspectRatio="none"
+                    className="absolute -bottom-2 left-0 h-3 w-full"
+                  >
+                    <motion.path
+                      d="M2 9 Q 50 1 98 7"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="3"
+                      strokeLinecap="round"
+                      initial={{ pathLength: 0, opacity: 0 }}
+                      whileInView={{ pathLength: 1, opacity: 1 }}
+                      viewport={{ once: true }}
+                      transition={{
+                        duration: 1,
+                        delay: 0.5,
+                        ease: "easeInOut",
+                      }}
+                    />
+                  </svg>
+                </span>{" "}
+                wallet?
               </motion.h2>
 
               <motion.p
@@ -112,31 +172,57 @@ const PricingSection = () => {
                 <div className="bg-secondary/50 backdrop-blur-sm p-1.5 rounded-2xl border border-border flex items-center gap-2">
                   <button
                     onClick={() => setIsYearly(false)}
-                    className={`px-6 py-2.5 rounded-md text-sm font-bold transition-all duration-300 ${
+                    className={`relative px-6 py-2.5 rounded-md text-sm font-bold transition-colors duration-300 ${
                       !isYearly
-                        ? "bg-primary text-primary-foreground shadow-lg shadow-primary/20 scale-105"
+                        ? "text-primary-foreground"
                         : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
-                    Monthly
+                    {!isYearly && (
+                      <motion.span
+                        layoutId="billing-pill"
+                        transition={{
+                          type: "spring",
+                          stiffness: 350,
+                          damping: 30,
+                        }}
+                        className="absolute inset-0 rounded-md bg-primary shadow-lg shadow-primary/20"
+                      />
+                    )}
+                    <span className="relative">Monthly</span>
                   </button>
                   <button
                     onClick={() => setIsYearly(true)}
-                    className={`px-6 py-2.5 rounded-md text-sm font-bold transition-all duration-300 relative ${
+                    className={`relative px-6 py-2.5 rounded-md text-sm font-bold transition-colors duration-300 ${
                       isYearly
-                        ? "bg-primary text-primary-foreground shadow-lg shadow-primary/20 scale-105"
+                        ? "text-primary-foreground"
                         : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
-                    Yearly
+                    {isYearly && (
+                      <motion.span
+                        layoutId="billing-pill"
+                        transition={{
+                          type: "spring",
+                          stiffness: 350,
+                          damping: 30,
+                        }}
+                        className="absolute inset-0 rounded-md bg-primary shadow-lg shadow-primary/20"
+                      />
+                    )}
+                    <span className="relative">Yearly</span>
                     {/* Save Badge */}
-                    <span
-                      className={`absolute -top-3 -right-3 px-2 py-0.5 rounded-lg bg-chart-2 text-[10px] text-black font-black uppercase shadow-sm transition-opacity duration-300 ${
-                        isYearly ? "opacity-100" : "opacity-80"
-                      }`}
+                    <motion.span
+                      animate={reduce ? undefined : { rotate: [0, -8, 8, 0] }}
+                      transition={{
+                        duration: 0.6,
+                        repeat: Infinity,
+                        repeatDelay: 2,
+                      }}
+                      className="absolute -top-3 -right-3 px-2 py-0.5 rounded-lg bg-chart-2 text-[10px] text-black font-black uppercase shadow-sm"
                     >
-                      -20%
-                    </span>
+                      -17%
+                    </motion.span>
                   </button>
                 </div>
               </div>
@@ -159,17 +245,31 @@ const PricingSection = () => {
           {tiers.map((tier, index) => (
             <motion.div
               key={tier.name}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              whileHover={{ y: -10 }}
-              className={`relative flex flex-col p-8 rounded-3xl border transition-all duration-300 ${
+              custom={index}
+              variants={cardVariants}
+              initial="hidden"
+              whileInView="show"
+              whileHover="hover"
+              viewport={{ once: true, amount: 0.2 }}
+              className={`relative flex flex-col p-8 rounded-3xl border transition-[box-shadow,border-color] duration-300 ${
                 tier.popular
-                  ? "bg-primary text-primary-foreground shadow-2xl shadow-primary/20 border-primary scale-105 z-10"
+                  ? "bg-primary text-primary-foreground shadow-2xl shadow-primary/20 border-primary lg:-my-3 z-10"
                   : "bg-card text-card-foreground border-border hover:border-primary/50 shadow-sm"
               }`}
             >
+              {tier.popular && !reduce && (
+                <motion.div
+                  aria-hidden
+                  animate={{ opacity: [0.2, 0.6, 0.2] }}
+                  transition={{
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
+                  className="absolute -inset-1 -z-10 rounded-[1.75rem] bg-primary blur-xl"
+                />
+              )}
+
               {tier.popular && (
                 <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-foreground text-background text-[10px] font-bold uppercase tracking-widest py-1.5 px-4 rounded-full shadow-xl">
                   Most Popular
@@ -196,8 +296,18 @@ const PricingSection = () => {
               </p>
 
               <div className="mb-8">
-                <span className="text-4xl font-black">
-                  ${isYearly ? tier.yearlyPrice : tier.monthlyPrice}
+                <span className="inline-flex overflow-hidden align-bottom text-4xl font-black tabular-nums">
+                  <AnimatePresence mode="wait" initial={false}>
+                    <motion.span
+                      key={isYearly ? "year" : "month"}
+                      initial={{ y: "100%", opacity: 0 }}
+                      animate={{ y: 0, opacity: 1 }}
+                      exit={{ y: "-100%", opacity: 0 }}
+                      transition={{ duration: 0.25 }}
+                    >
+                      ${isYearly ? tier.yearlyPrice : tier.monthlyPrice}
+                    </motion.span>
+                  </AnimatePresence>
                 </span>
                 <span
                   className={`text-sm font-medium ${
@@ -210,9 +320,13 @@ const PricingSection = () => {
                 </span>
               </div>
 
-              <ul className="space-y-4 mb-8 flex-grow">
+              <motion.ul
+                variants={listVariants}
+                className="space-y-4 mb-8 flex-grow"
+              >
                 {tier.features.map((feature) => (
-                  <li
+                  <motion.li
+                    variants={featureVariants}
                     key={feature}
                     className="flex items-start gap-3 text-sm font-medium"
                   >
@@ -223,17 +337,18 @@ const PricingSection = () => {
                       strokeWidth={3}
                     />
                     <span>{feature}</span>
-                  </li>
+                  </motion.li>
                 ))}
-              </ul>
+              </motion.ul>
 
               <button
-                className={`w-full py-3 px-6 rounded-lg font-bold transition-all duration-300 active:scale-95 ${
+                className={`group relative overflow-hidden w-full py-3 px-6 rounded-lg font-bold transition-all duration-300 active:scale-95 ${
                   tier.popular
                     ? "bg-white text-primary hover:bg-opacity-90 shadow-lg shadow-black/10"
                     : "bg-primary text-primary-foreground hover:shadow-lg hover:shadow-primary/30"
                 }`}
               >
+                <span className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-current to-transparent opacity-20" />
                 Get Started Now
               </button>
             </motion.div>

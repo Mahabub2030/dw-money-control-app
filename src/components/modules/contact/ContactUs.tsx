@@ -52,7 +52,7 @@ const ContactUs = () => {
                 {
                   icon: <Mail />,
                   title: "Support Email",
-                  detail: "support@neopay.com",
+                  detail: "support@DW.com",
                   sub: "Response within 2 hours",
                 },
                 {
@@ -65,7 +65,7 @@ const ContactUs = () => {
                   icon: <MapPin />,
                   title: "Headquarters",
                   detail: "Banani, Dhaka, Bangladesh",
-                  sub: "NeoPay Finance Tower",
+                  sub: "DW Finance Tower",
                 },
               ].map((item, index) => (
                 <motion.div
@@ -172,7 +172,7 @@ const ContactUs = () => {
 
                   <Button className="w-full h-14 text-lg font-bold rounded-lg shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all duration-300">
                     <Send className="w-5 h-5 mr-2" />
-                    Connect with NeoPay
+                    Connect with DW
                   </Button>
                 </form>
               </CardContent>

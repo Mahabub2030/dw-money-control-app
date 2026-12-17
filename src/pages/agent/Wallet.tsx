@@ -70,7 +70,7 @@ type UserType = {
 
 export default function AgentWallet() {
   const { data: userData, isLoading: userLoading } = useGetAllUserAndAgentQuery(
-    { user: "user" }
+    { user: "user" },
   );
   const { data: walletData } = useGetMeWalletQuery(undefined);
   const [agentCashIn] = useAgentCashInMutation();
@@ -205,7 +205,7 @@ export default function AgentWallet() {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8 animate-in fade-in duration-500">
       <Helmet>
-        <title>Agent Terminal | NEOPAY</title>
+        <title>Agent Terminal | DW</title>
       </Helmet>
 
       {/* Modern Dashboard Header */}
@@ -626,7 +626,7 @@ export default function AgentWallet() {
                                 ৳
                                 {calculateFee(
                                   withdrawForm.watch("amount") || 0,
-                                  "WITHDRAW"
+                                  "WITHDRAW",
                                 ).fee.toLocaleString()}
                               </span>
                             </div>
@@ -639,7 +639,7 @@ export default function AgentWallet() {
                                 ৳
                                 {calculateFee(
                                   withdrawForm.watch("amount") || 0,
-                                  "WITHDRAW"
+                                  "WITHDRAW",
                                 ).totalAmount.toLocaleString()}
                               </span>
                             </div>

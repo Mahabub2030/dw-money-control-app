@@ -5,7 +5,7 @@ const UnAuthorized = () => {
   return (
     <div className="flex flex-col items-center justify-center h-screen text-center px-4">
       <Helmet>
-        <title>UnAuthorized - NEOPAY</title>
+        <title>UnAuthorized - DW</title>
         <meta name="description" content="This is UnAuthorized Page" />
       </Helmet>
       <h1 className="text-6xl font-bold text-red-600">403</h1>

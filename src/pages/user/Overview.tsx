@@ -113,7 +113,7 @@ export default function Overview() {
 
   const balanceText = useMemo(
     () => (hidden ? "••••••" : formatBDT(walletData?.data?.balance ?? 0)),
-    [hidden, walletData?.data?.balance]
+    [hidden, walletData?.data?.balance],
   );
 
   function goAction(tab: "deposit" | "withdraw" | "send") {
@@ -124,14 +124,14 @@ export default function Overview() {
     ?.slice()
     ?.sort(
       (a: any, b: any) =>
-        new Date(b.date).getTime() - new Date(a.date).getTime()
+        new Date(b.date).getTime() - new Date(a.date).getTime(),
     )
     ?.slice(0, 5);
 
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8">
       <Helmet>
-        <title>Dashboard | NEOPAY</title>
+        <title>Dashboard | DW</title>
       </Helmet>
 
       {/* Header */}

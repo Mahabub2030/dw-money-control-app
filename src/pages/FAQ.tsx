@@ -7,7 +7,7 @@ const FAQ = () => {
   return (
     <main className="py-20 w-11/12 md:w-11/12 lg:w-11/12 xl:container mx-auto">
       <Helmet>
-        <title>FAQ - NEOPAY</title>
+        <title>FAQ - DW</title>
         <meta name="description" content="This is FAQ Page" />
       </Helmet>
       <div>

@@ -21,7 +21,7 @@ import { AdminAnalyticsChart } from "@/components/modules/admin/AdminChart";
 
 export default function Overview() {
   const { data: userData, isLoading: userLoading } = useGetAllUserAndAgentQuery(
-    { user: "user" }
+    { user: "user" },
   );
   const { data: agentData, isLoading: agentLoading } =
     useGetAllUserAndAgentQuery({ user: "agent" });
@@ -73,7 +73,7 @@ export default function Overview() {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8 animate-in fade-in duration-500">
       <Helmet>
-        <title>Admin Dashboard | NEOPAY</title>
+        <title>Admin Dashboard | DW</title>
       </Helmet>
 
       {/* Modern Header Section */}

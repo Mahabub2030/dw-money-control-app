@@ -151,7 +151,7 @@ const FeaturesStats = () => {
                       <div
                         className={cn(
                           "p-3 rounded-xl transition-transform duration-300 group-hover:scale-110",
-                          f.bgColor
+                          f.bgColor,
                         )}
                       >
                         <f.icon className={cn("w-6 h-6", f.color)} />
@@ -188,7 +188,7 @@ const FeaturesStats = () => {
 
           <CardHeader>
             <CardTitle className="text-xl">Get Started</CardTitle>
-            <CardDescription>Join the NeoPay ecosystem today.</CardDescription>
+            <CardDescription>Join the DW ecosystem today.</CardDescription>
           </CardHeader>
 
           <CardContent className="space-y-6 flex-grow">

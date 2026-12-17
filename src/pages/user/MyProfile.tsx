@@ -104,10 +104,10 @@ export default function MyProfile() {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8 animate-in fade-in duration-700">
       <Helmet>
-        <title>Profile Settings | NEOPAY</title>
+        <title>Profile Settings | DW</title>
         <meta
           name="description"
-          content="Manage your NeoPay profile and security settings"
+          content="Manage your DW profile and security settings"
         />
       </Helmet>
 
@@ -177,7 +177,7 @@ export default function MyProfile() {
                       {userData?.data?.createdAt
                         ? new Date(userData.data.createdAt).toLocaleDateString(
                             "en-US",
-                            { year: "numeric", month: "long" }
+                            { year: "numeric", month: "long" },
                           )
                         : "N/A"}
                     </p>
@@ -391,7 +391,7 @@ export default function MyProfile() {
                   Hello {userData?.data?.name?.split(" ")[0]},
                 </span>{" "}
                 your security is our priority. Never share your password or OTP
-                with anyone. NeoPay will never ask for your credentials.
+                with anyone. DW will never ask for your credentials.
               </p>
             </div>
           </div>

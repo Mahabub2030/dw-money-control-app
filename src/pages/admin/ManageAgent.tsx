@@ -126,7 +126,7 @@ const ManageAgent = () => {
   return (
     <div className="max-w-7xl container mx-auto py-6 space-y-8 ">
       <Helmet>
-        <title>Agent Management | NEOPAY</title>
+        <title>Agent Management | DW</title>
       </Helmet>
 
       {/* Header */}
@@ -193,7 +193,7 @@ const ManageAgent = () => {
               <div
                 className={`h-1.5 w-full ${item.color.replace(
                   "text",
-                  "bg"
+                  "bg",
                 )} opacity-20`}
               />
             </Card>

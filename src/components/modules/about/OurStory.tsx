@@ -47,8 +47,8 @@ const StoryPage = () => {
             transition={{ delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground leading-relaxed"
           >
-            NeoPay started with a bold dream — to simplify digital transactions
-            and make them accessible, safe, and effortless for everyone.
+            DW started with a bold dream — to simplify digital transactions and
+            make them accessible, safe, and effortless for everyone.
           </motion.p>
         </div>
 
@@ -90,7 +90,7 @@ const StoryPage = () => {
               transition={{ delay: idx * 0.1 }}
               className={cn(
                 item.col,
-                "relative group overflow-hidden rounded-2xl shadow-xl min-h-[200px] sm:min-h-[250px] md:h-64 lg:h-72"
+                "relative group overflow-hidden rounded-2xl shadow-xl min-h-[200px] sm:min-h-[250px] md:h-64 lg:h-72",
               )}
             >
               <img
@@ -149,8 +149,8 @@ const StoryPage = () => {
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               We envision a future where financial empowerment is in everyone’s
-              hands. NeoPay is about creating opportunities, fostering trust,
-              and redefining the way people experience finance.
+              hands. DW is about creating opportunities, fostering trust, and
+              redefining the way people experience finance.
             </p>
             <div className="grid grid-cols-2 gap-6 pt-4">
               <div className="flex items-center gap-3">
@@ -182,7 +182,7 @@ const StoryPage = () => {
               Collaboration.
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              At NeoPay, we foster innovation through collaboration. Our culture
+              At DW, we foster innovation through collaboration. Our culture
               encourages creativity, teamwork, and support, making space for
               breakthrough ideas in digital finance.
             </p>

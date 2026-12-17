@@ -121,7 +121,7 @@ export default function MyProfile() {
       className="max-w-7xl container mx-auto py-6 space-y-8"
     >
       <Helmet>
-        <title>Admin Profile | NEOPAY</title>
+        <title>Admin Profile | DW</title>
         <meta name="description" content="Manage your professional profile" />
       </Helmet>
 
@@ -221,7 +221,7 @@ export default function MyProfile() {
                         <p className="text-sm font-bold text-foreground">
                           {adminData?.data?.createdAt
                             ? new Date(
-                                adminData.data.createdAt
+                                adminData.data.createdAt,
                               ).toLocaleDateString("en-US", {
                                 year: "numeric",
                                 month: "long",
@@ -421,7 +421,7 @@ export default function MyProfile() {
       {/* Brand Footer */}
       <motion.div variants={fadeInUp} className="text-center pt-8 opacity-40">
         <p className="text-[10px] font-black uppercase tracking-[0.5em] text-muted-foreground">
-          © {new Date().getFullYear()} NeoPay Fintech • Secure Admin Terminal
+          © {new Date().getFullYear()} DW Fintech • Secure Admin Terminal
         </p>
       </motion.div>
     </motion.div>

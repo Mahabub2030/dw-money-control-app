@@ -1,61 +1,127 @@
-// import { Badge } from "@/components/ui/badge";
-
-// const FeaturesHeader = () => {
-//   return (
-//     <section className="text-center mb-12">
-//       <Badge className="mx-auto mb-2 rounded-full">Features</Badge>
-//       <h1 className="text-2xl md:text-4xl  font-bold">Features NeoPay</h1>
-//       <p className="max-w-2xl mx-auto mt-3 text-muted-foreground">
-//         Secure, role-based, and scalable features built for users, agents, and
-//         admins. Real-world workflows, bank-level security, and mobile-first
-//         experience.
-//       </p>
-//     </section>
-//   );
-// };
-
-// export default FeaturesHeader;
-
-import { motion } from "framer-motion";
+import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { Sparkles } from "lucide-react";
 
+const LINE_ONE = ["Powerful", "Features", "of"];
+
+const PARTICLES = [
+  { top: "15%", left: "14%", size: 8, duration: 5 },
+  { top: "22%", left: "83%", size: 11, duration: 7 },
+  { top: "70%", left: "9%", size: 9, duration: 6 },
+  { top: "65%", left: "88%", size: 7, duration: 4.5 },
+];
+
+const container: Variants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.1 } },
+};
+
+const rise: Variants = {
+  hidden: { opacity: 0, y: 30, filter: "blur(8px)" },
+  show: {
+    opacity: 1,
+    y: 0,
+    filter: "blur(0px)",
+    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+  },
+};
+
 const FeaturesHeader = () => {
+  const reduce = useReducedMotion();
+
   return (
     <section className="relative pb-16 md:pb-20 overflow-hidden">
-      {/* Background Decorative Glow (Subtle) */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none -z-10">
-        <div className="absolute top-[-20%] left-1/2 -translate-x-1/2 size-[400px] md:size-[600px] bg-primary/5 rounded-full blur-[100px]" />
+      {/* Background */}
+      <div className="absolute inset-0 pointer-events-none -z-10">
+        <motion.div
+          animate={reduce ? undefined : { scale: [1, 1.25, 1] }}
+          transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+          className="absolute top-[-20%] inset-x-0 mx-auto size-[400px] md:size-[600px] bg-primary/10 rounded-full blur-[100px]"
+        />
+        {PARTICLES.map((p) => (
+          <motion.span
+            key={p.left}
+            style={{ top: p.top, left: p.left, width: p.size, height: p.size }}
+            animate={
+              reduce ? undefined : { y: [0, -25, 0], opacity: [0.2, 0.8, 0.2] }
+            }
+            transition={{
+              duration: p.duration,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="absolute rounded-full bg-primary/50"
+          />
+        ))}
       </div>
 
       <div className="container mx-auto relative z-10">
-        <div className="mx-auto max-w-6xl text-center">
-          {/* Animated Badge */}
+        <motion.div
+          variants={container}
+          initial="hidden"
+          animate="show"
+          className="mx-auto max-w-6xl text-center"
+        >
+          {/* Badge */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5 }}
+            variants={rise}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs md:text-sm font-bold tracking-wider uppercase mb-6"
           >
-            <Sparkles className="size-4 animate-pulse" />
+            <motion.span
+              animate={
+                reduce
+                  ? undefined
+                  : { rotate: [0, 20, -20, 0], scale: [1, 1.2, 1] }
+              }
+              transition={{ duration: 2, repeat: Infinity, repeatDelay: 1 }}
+            >
+              <Sparkles className="size-4" />
+            </motion.span>
             <span>Powering Your Finances</span>
           </motion.div>
 
-          {/* Main Heading */}
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6"
-          >
-            Powerful Features of <br />
-            <span className="text-primary italic">NeoPay</span> Ecosystem
-          </motion.h1>
+          {/* Heading */}
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6">
+            {LINE_ONE.map((word) => (
+              <motion.span
+                key={word}
+                variants={rise}
+                className="inline-block mr-[0.25em]"
+              >
+                {word}
+              </motion.span>
+            ))}
+            <br />
+            <motion.span
+              variants={rise}
+              className="relative inline-block px-2 mr-[0.15em] text-primary italic"
+            >
+              DW
+              <svg
+                aria-hidden
+                viewBox="0 0 100 12"
+                preserveAspectRatio="none"
+                className="absolute -bottom-2 left-0 h-3 w-full"
+              >
+                <motion.path
+                  d="M2 9 Q 50 1 98 7"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="3"
+                  strokeLinecap="round"
+                  initial={{ pathLength: 0 }}
+                  animate={{ pathLength: 1 }}
+                  transition={{ duration: 1, delay: 0.9, ease: "easeInOut" }}
+                />
+              </svg>
+            </motion.span>
+            <motion.span variants={rise} className="inline-block">
+              Ecosystem
+            </motion.span>
+          </h1>
 
           {/* Description */}
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            variants={rise}
             className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto"
           >
             Secure, role-based, and scalable features built for users, agents,
@@ -63,14 +129,22 @@ const FeaturesHeader = () => {
             and a mobile-first design.
           </motion.p>
 
-          {/* Decorative Bottom Line */}
+          {/* Bottom line with a moving shine */}
           <motion.div
             initial={{ width: 0 }}
-            animate={{ width: "80px" }}
-            transition={{ duration: 1, delay: 0.5 }}
-            className="h-1.5 bg-primary rounded-full mx-auto mt-10"
-          />
-        </div>
+            animate={{ width: 80 }}
+            transition={{ duration: 1, delay: 0.8 }}
+            className="relative h-1.5 bg-primary rounded-full mx-auto mt-10 overflow-hidden"
+          >
+            {!reduce && (
+              <motion.span
+                animate={{ x: ["-100%", "200%"] }}
+                transition={{ duration: 1.5, repeat: Infinity, repeatDelay: 1 }}
+                className="absolute inset-y-0 w-1/2 bg-gradient-to-r from-transparent via-white/70 to-transparent"
+              />
+            )}
+          </motion.div>
+        </motion.div>
       </div>
     </section>
   );

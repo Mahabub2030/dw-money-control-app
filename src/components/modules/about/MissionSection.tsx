@@ -68,8 +68,8 @@ const MissionSection = () => {
             className="text-lg text-muted-foreground leading-relaxed"
           >
             We aim to make digital finance secure, affordable, accessible, and
-            trusted by everyone. At NeoPay, we don't just transfer money; we
-            build trust.
+            trusted by everyone. At DW, we don't just transfer money; we build
+            trust.
           </motion.p>
         </div>
 
@@ -91,7 +91,7 @@ const MissionSection = () => {
                 <div
                   className={cn(
                     "w-14 h-14 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-500 group-hover:rotate-[360deg]",
-                    item.accent
+                    item.accent,
                   )}
                 >
                   <item.icon className="w-7 h-7" />

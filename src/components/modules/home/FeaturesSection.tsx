@@ -51,7 +51,7 @@ const FeaturesSection = () => {
             viewport={{ once: true }}
             className="px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-bold tracking-wider uppercase"
           >
-            Why Choose NeoPay
+            Why Choose DW
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -70,8 +70,8 @@ const FeaturesSection = () => {
             transition={{ delay: 0.2 }}
             className="mt-4 text-lg text-muted-foreground"
           >
-            Join millions of users who trust NeoPay for their daily financial
-            needs. Fast, secure, and always reliable.
+            Join millions of users who trust DW for their daily financial needs.
+            Fast, secure, and always reliable.
           </motion.p>
         </div>
 
@@ -91,7 +91,7 @@ const FeaturesSection = () => {
               <div
                 className={cn(
                   "w-14 h-14 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-500 group-hover:rotate-[360deg]",
-                  item.bgColor
+                  item.bgColor,
                 )}
               >
                 <item.icon className={cn("w-7 h-7", item.color)} />
