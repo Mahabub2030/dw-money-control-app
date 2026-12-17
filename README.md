@@ -7,7 +7,7 @@
 ## Live Link
 
 ```
-https://Wallet-wallet.vercel.app/
+https://dw-money-control-app.vercel.app/
 ```
 
 ## Admin, Agent and Admin Email, Password
@@ -18,11 +18,11 @@ Admin:
   password: Admin123@
 
 Agent:
- email: mukithossen7@gmail.com
+ email: agent@gmail.com
  password: Agent123@
 
  User:
- email: hossenmukit7@gmail.com
+ email: User@gmail.com
  password: User123@
 ```
 
@@ -55,19 +55,19 @@ Agent:
 ## Installation & Setup
 
 ```
-git clone https://github.com/MukitHossen7/Digital_Wallet_Client
+git clone
 ```
 
 ```
-cd Digital_Wallet_Client
+cd
 ```
 
 ```
-npm install
+bun install
 ```
 
 ```
-npm run dev
+bun run dev
 ```
 
 ## Folder Structure
@@ -97,7 +97,7 @@ digital-wallet-frontend/
 
 ## Author
 
-- Developed by **Mukit Hossen**
+- Developed by **Mahabub**
 - **FullStack Developer**
 
 ---
@@ -156,4 +156,5 @@ digital-wallet-frontend/
 - "typescript": "^5.5.3",
 - "typescript-eslint": "^8.7.0",
 - "vite": "^5.4.8"
+
 # dw-money-control-app
