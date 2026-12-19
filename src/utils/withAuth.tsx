@@ -1,4 +1,4 @@
-import { useGetMeQuery } from "@/redux/features/auth/auth.api";
+import { useGetMeQuery } from "@/features/auth/auth.api";
 import { TRole } from "@/types";
 import type { ComponentType } from "react";
 import { Navigate } from "react-router";

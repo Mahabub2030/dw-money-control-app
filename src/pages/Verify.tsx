@@ -26,7 +26,7 @@ import { cn } from "@/lib/utils";
 import {
   useSendOTPMutation,
   useVerifyOTPMutation,
-} from "@/redux/features/auth/auth.api";
+} from "@/features/auth/auth.api";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet";

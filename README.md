@@ -116,7 +116,7 @@ Digital_Wallet_API/
 
 ### Prerequisites
 
-- Node.js and npm
+- Node.js and bun
 - MongoDB database
 - Redis instance
 - Optional provider accounts for email, Google OAuth, Cloudinary and SSLCommerz
@@ -184,7 +184,7 @@ Never commit `.env` or real credentials. Use unique secrets and a publicly acces
 ### 4. Start the development server
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 Local API: `http://localhost:5000`

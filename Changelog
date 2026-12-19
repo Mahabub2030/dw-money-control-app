@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this project are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] - 2026-12-19
+
+### Added
+- JWT login, token refresh and logout.
+- Role-based access for User, Agent and Admin, with guarded routes.
+- Wallet features: deposit, transfer and cash-in/cash-out.
+- Transaction history with per-user scoped requests.
+- Redux Toolkit store with RTK Query API slices.
+- Responsive UI built with Tailwind CSS and Shadcn UI.
+- Mock data mode for demos without a backend.

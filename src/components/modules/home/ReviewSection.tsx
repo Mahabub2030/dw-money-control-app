@@ -1,4 +1,4 @@
-import { useGetMeQuery } from "@/redux/features/auth/auth.api";
+import { useGetMeQuery } from "@/features/auth/auth.api";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";

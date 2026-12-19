@@ -38,12 +38,12 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { calculateFee } from "@/utils/claculateFee";
-import { useGetAllUserAndAgentQuery } from "@/redux/features/user/user.api";
-import { useGetMeWalletQuery } from "@/redux/features/wallet/wallet.api";
+import { useGetAllUserAndAgentQuery } from "@/features/user/user.api";
+import { useGetMeWalletQuery } from "@/features/wallet/wallet.api";
 import {
   useAgentCashInMutation,
   useAgentCashOutMutation,
-} from "@/redux/features/transaction/transaction.api";
+} from "@/features/transaction/transaction.api";
 import { Helmet } from "react-helmet";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { Badge } from "@/components/ui/badge";

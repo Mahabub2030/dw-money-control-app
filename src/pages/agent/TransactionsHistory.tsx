@@ -19,7 +19,7 @@ import {
   History,
   ArrowUpRight,
 } from "lucide-react";
-import { useGetMeTransactionQuery } from "@/redux/features/transaction/transaction.api";
+import { useGetMeTransactionQuery } from "@/features/transaction/transaction.api";
 import {
   Table,
   TableBody,

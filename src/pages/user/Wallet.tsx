@@ -43,12 +43,12 @@ import {
   useAddMoneyMutation,
   useSendMoneyMutation,
   useWithdrawMoneyMutation,
-} from "@/redux/features/transaction/transaction.api";
-import { useGetMeWalletQuery } from "@/redux/features/wallet/wallet.api";
+} from "@/features/transaction/transaction.api";
+import { useGetMeWalletQuery } from "@/features/wallet/wallet.api";
 import DepositFeeSummary from "@/components/modules/user/wallet/DepositFeeSummary";
 import WithdrawFeeSummary from "@/components/modules/user/wallet/WithdrawFeeSummary";
 import SendMoneyFeeSummary from "@/components/modules/user/wallet/SendMoneyFeeSummary";
-import { useGetAllUserAndAgentQuery } from "@/redux/features/user/user.api";
+import { useGetAllUserAndAgentQuery } from "@/features/user/user.api";
 import { Helmet } from "react-helmet";
 import { WalletHeader } from "@/components/modules/user/wallet/WalletHeader";
 import { QuickAmounts } from "@/components/modules/user/wallet/QuickAmounts";

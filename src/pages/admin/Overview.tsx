@@ -9,11 +9,11 @@ import {
 } from "lucide-react";
 
 import { Skeleton } from "@/components/ui/skeleton";
-import { useGetAllUserAndAgentQuery } from "@/redux/features/user/user.api";
+import { useGetAllUserAndAgentQuery } from "@/features/user/user.api";
 import {
   useGetALLTransactionQuery,
   useGetAllTransactionVolumeQuery,
-} from "@/redux/features/transaction/transaction.api";
+} from "@/features/transaction/transaction.api";
 import { Helmet } from "react-helmet";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { Badge } from "@/components/ui/badge";

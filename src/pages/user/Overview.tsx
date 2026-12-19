@@ -40,8 +40,8 @@ import {
 import ActionCard from "@/components/modules/user/overview/ActionCard";
 import StatusBadge from "@/components/modules/user/overview/StatusBadge";
 import EmptyState from "@/components/modules/user/overview/EmptyState";
-import { useGetMeWalletQuery } from "@/redux/features/wallet/wallet.api";
-import { useGetMeTransactionQuery } from "@/redux/features/transaction/transaction.api";
+import { useGetMeWalletQuery } from "@/features/wallet/wallet.api";
+import { useGetMeTransactionQuery } from "@/features/transaction/transaction.api";
 import { Helmet } from "react-helmet";
 
 // Types remain unchanged...

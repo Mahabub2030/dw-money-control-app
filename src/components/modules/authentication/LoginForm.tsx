@@ -242,7 +242,7 @@ import {
 } from "@/components/ui/form";
 import Password from "@/components/ui/Password";
 import config from "@/config";
-import { useLoginMutation } from "@/redux/features/auth/auth.api";
+import { useLoginMutation } from "@/features/auth/auth.api";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { motion } from "framer-motion";
 import { ChevronLeft, KeyRound, Mail } from "lucide-react";

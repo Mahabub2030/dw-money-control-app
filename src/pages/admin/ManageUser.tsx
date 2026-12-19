@@ -22,7 +22,7 @@ import {
   Phone,
   Mail,
 } from "lucide-react";
-import { useGetAllUsersStatisticsQuery } from "@/redux/features/stats/stats.api";
+import { useGetAllUsersStatisticsQuery } from "@/features/stats/stats.api";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import {
   Table,
@@ -36,7 +36,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import {
   useHandleBlockMutation,
   useUnBlockUserMutation,
-} from "@/redux/features/user/user.api";
+} from "@/features/user/user.api";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { MdBlockFlipped } from "react-icons/md";

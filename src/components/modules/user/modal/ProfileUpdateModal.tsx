@@ -18,8 +18,8 @@ import {
   DialogClose,
 } from "@/components/ui/dialog";
 
-import { useGetMeQuery } from "@/redux/features/auth/auth.api";
-import { useUpdateUserProfileMutation } from "@/redux/features/user/user.api";
+import { useGetMeQuery } from "@/features/auth/auth.api";
+import { useUpdateUserProfileMutation } from "@/features/user/user.api";
 import { toast } from "sonner";
 import SingleImageUploader from "@/components/SingleImageUploader";
 import {

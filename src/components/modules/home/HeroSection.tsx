@@ -26,7 +26,7 @@ import { useNavigate } from "react-router";
 
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/layout/Logo";
-import { useGetMeQuery } from "@/redux/features/auth/auth.api";
+import { useGetMeQuery } from "@/features/auth/auth.api";
 
 const WORDS = ["Anywhere.", "Anytime.", "Instantly.", "Securely."];
 

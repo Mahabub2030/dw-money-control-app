@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { useEffect, useMemo, useState } from "react";
-import { useGetALLTransactionQuery } from "@/redux/features/transaction/transaction.api";
+import { useGetALLTransactionQuery } from "@/features/transaction/transaction.api";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import {

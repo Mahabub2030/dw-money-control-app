@@ -14,11 +14,11 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { useGetAllAgentStatisticsQuery } from "@/redux/features/stats/stats.api";
+import { useGetAllAgentStatisticsQuery } from "@/features/stats/stats.api";
 import {
   useApproveAgentMutation,
   useSuspendAgentMutation,
-} from "@/redux/features/user/user.api";
+} from "@/features/user/user.api";
 import {
   MapPin,
   UserCheck,

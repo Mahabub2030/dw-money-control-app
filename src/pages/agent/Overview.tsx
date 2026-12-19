@@ -35,7 +35,7 @@ import {
   ChartTooltipContent,
 } from "@/components/ui/chart";
 import StatCard from "@/components/modules/agent/overview/StatCard";
-import { useGetTransactionSummeryQuery } from "@/redux/features/transaction/transaction.api";
+import { useGetTransactionSummeryQuery } from "@/features/transaction/transaction.api";
 import { Helmet } from "react-helmet";
 import { motion } from "framer-motion";
 import { Separator } from "@/components/ui/separator";

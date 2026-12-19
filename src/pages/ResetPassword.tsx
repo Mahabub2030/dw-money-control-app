@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/card";
 import { DialogFooter } from "@/components/ui/dialog";
 import Password from "@/components/ui/Password";
-import { useResetPasswordMutation } from "@/redux/features/auth/auth.api";
+import { useResetPasswordMutation } from "@/features/auth/auth.api";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useEffect } from "react";
 import { useForm } from "react-hook-form";

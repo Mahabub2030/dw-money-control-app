@@ -376,7 +376,7 @@ import {
 } from "lucide-react";
 import EmptyState from "@/components/modules/user/transaction/EmptyState";
 import StatusBadge from "@/components/modules/user/transaction/StatusBadge";
-import { useGetMeTransactionQuery } from "@/redux/features/transaction/transaction.api";
+import { useGetMeTransactionQuery } from "@/features/transaction/transaction.api";
 import { Helmet } from "react-helmet";
 import DateComponent from "@/components/date-component";
 

@@ -13,8 +13,8 @@ import {
 } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { useGetMeQuery } from "@/redux/features/auth/auth.api";
-import { useUpdateUserProfileMutation } from "@/redux/features/user/user.api";
+import { useGetMeQuery } from "@/features/auth/auth.api";
+import { useUpdateUserProfileMutation } from "@/features/user/user.api";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
   SquarePen,
@@ -41,7 +41,7 @@ const profileSchema = z.object({
     .max(20)
     .regex(
       /^(?:\+?88)?01[3-9][0-9]{8}$/,
-      "Enter a valid Bangladeshi phone (e.g. 017XXXXXXXX)"
+      "Enter a valid Bangladeshi phone (e.g. 017XXXXXXXX)",
     ),
   address: z.string().min(2, { error: "Address is Required" }),
 });

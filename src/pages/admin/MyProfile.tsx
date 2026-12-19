@@ -31,7 +31,7 @@ import {
 import {
   useChangePasswordMutation,
   useGetMeQuery,
-} from "@/redux/features/auth/auth.api";
+} from "@/features/auth/auth.api";
 import { toast } from "sonner";
 
 import { Helmet } from "react-helmet";

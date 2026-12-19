@@ -8,7 +8,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
-import { useGetMeQuery } from "@/redux/features/auth/auth.api";
+import { useGetMeQuery } from "@/features/auth/auth.api";
 import { motion } from "framer-motion";
 import {
   Clock,

@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/popover";
 import { role } from "@/constants/role";
 import { cn } from "@/lib/utils";
-import { useGetMeQuery } from "@/redux/features/auth/auth.api";
+import { useGetMeQuery } from "@/features/auth/auth.api";
 import { IoMdLogIn } from "react-icons/io";
 import { Link, useLocation } from "react-router";
 import { Logo } from "./Logo";
