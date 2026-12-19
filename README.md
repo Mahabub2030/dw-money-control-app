@@ -373,6 +373,6 @@ If you find this project useful, please consider giving it a star on GitHub.
 
 ---
 
-**Vibe69 — Digital Wallet System**
+** - Developed and maintained by Mahabub Alam **
 
-Built with ❤️ using TypeScript, Express.js and MongoDB.
+Built with ❤️ using TypeScript, Express.js, and MongoDB.
